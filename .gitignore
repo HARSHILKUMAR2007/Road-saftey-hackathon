@@ -1,0 +1,7 @@
+# Study answers stay on the laptop
+data/
+
+__pycache__/
+*.pyc
+node_modules/
+.tmp/
