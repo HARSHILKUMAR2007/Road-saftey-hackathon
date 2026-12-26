@@ -8,6 +8,8 @@ Road Safety Hackathon 2027, CoERS, IIT Madras. Theme 02. Team Second Sight: Hars
 
 Ek Second is a road simulator that runs in the browser of a laptop or phone. You ride a motorbike through Indian streets and practise seeing danger early. Then you get off the bike, cross on foot, and see yourself from the rider's seat.
 
+**To watch:** the [demo video](https://github.com/HARSHILKUMAR2007/Road-saftey-hackathon/blob/main/submission/3-Demo-Video.mp4) shows everything in two minutes.
+
 **To start:** unpack the ZIP and double-click `start.bat`. The browser opens by itself. (On GitHub, get the ZIP with *Code*, then *Download ZIP*.) For Mac, Linux and phones see [Setup and run](#4-setup-and-run).
 
 ## 1. Theme and problem
@@ -180,7 +182,7 @@ Everything below is free. There is nothing to buy.
 | 3D drawing | [three.js](https://threejs.org) r165, MIT licence, in `web/vendor` |
 | Fonts | Overpass and Mukta, SIL Open Font Licence, in `web/fonts` |
 | Roads, vehicles, people, signs, sounds, QR code | Drawn by our own code. No downloaded models, photos or recordings |
-| Demo video | Filmed from this app by a script, one frame at a time. The voice is a computer voice, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0 licence |
+| Demo video | Filmed from this app by a script, one frame at a time. The effects, the music and all sounds are made by our own code, with no recordings. The voice is a computer voice, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0 licence |
 | Licence | Our own code is open source, MIT licence, see `LICENSE` |
 | Help | The code, drawings, documents and video were made with Claude Code, an AI coding assistant |
 
@@ -223,7 +225,9 @@ We want riders to brake half a second earlier after practice, and still do so a 
 
 ![Five pictures from the demo video and five slides from the pitch deck](docs/film.jpg)
 
-Both are in the same Google Drive folder as this ZIP. What the video shows of the app runs from this folder: the site, the two riders who brake after one and two seconds (page *How it works*), the test, practice, walking, and roads made from a sentence.
+Both are in the same Google Drive folder as this ZIP, and on GitHub: [demo video](https://github.com/HARSHILKUMAR2007/Road-saftey-hackathon/blob/main/submission/3-Demo-Video.mp4), [pitch deck](https://github.com/HARSHILKUMAR2007/Road-saftey-hackathon/blob/main/submission/4-Pitch-Deck.pdf).
+
+What the video shows of the app runs from this folder: the site, the two riders who brake after one and two seconds (page *How it works*), the test, practice, walking, and roads made from a sentence. The slow motion, the music and the labels were added in the film.
 
 ## 8. Team
 
