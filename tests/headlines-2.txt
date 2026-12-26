@@ -1,0 +1,114 @@
+# Second set: real Indian news headlines collected by web search on 25 December 2026, AFTER the reader was last changed, and labelled (by Claude Code) BEFORE it was run on them.
+# None of these is in headlines-1.txt. label | headline | source.
+# "-" = the headline does not say enough, or it is not one of the 12 kinds, so the reader should say it can't tell.
+# "headon" accepts overtake or wrongside. "onfoot" (a teenager, or an adult with a child) accepts elder or ball.
+swerve | Biker dies hitting pothole in south Delhi's Tigri; PWD, DMRC deny road jurisdiction | theprint.in
+swerve | Mumbai: 20-Year-Old Biker Dies After Falling Into Pothole, Crushed By Truck On Mumbai-Nashik Highway | freepressjournal.in
+swerve | Palghar Tragedy: 55-Year-Old Biker Crushed To Death After Hitting Pothole In Virar, Residents Blame Civic Negligence | freepressjournal.in
+swerve | Thane: Yet another biker hits pothole; gets crushed under bus | freepressjournal.in
+swerve | Mumbai: Deadly pothole claims woman bikers life, Aditya Thackeray assures action | freepressjournal.in
+swerve | Thane Tragedy: 59-Year-Old Biker Dies After Lost Control On Pothole-Ridden Road, Crushed Under Dumper In Bhiwandi; Case Registered | freepressjournal.in
+swerve | Locals lash out at BBMP after pothole claims another life in Bengaluru | theprint.in
+swerve | Thane Horror: 7 pothole deaths in a month; latest death after biker crushed by tanker | freepressjournal.in
+- | 'No lessons learnt': AAP, Congress slam Delhi Government over biker's death | tribuneindia.com
+- | Woman biker crushed to death by truck; police book her for negligent driving | tribuneindia.com
+uturn | Mumbai Road Accident: Unauthorised U-Turn Allegedly Triggers Fatal Chain Collision On SCLR; Rider Crushed By BEST Bus | freepressjournal.in
+- | Motorcyclist's death sparks outrage, kin allege police laxity | tribuneindia.com
+- | Two die in road mishaps in Jagraon | tribuneindia.com
+wrongside | Ahmedabad woman booked for driving on wrong side, causing motorcyclist's death | deshgujarat.com
+- | Lorry fatally runs over scooter rider in Guindy | dtnext.in
+wrongside | Mumbai: 67-Year-Old Killed In Wrong-Side Collision On WEH; 16-Yr-Old Dies In Separate Accident After His Electric Scooty Skids At Palm Beach Road | freepressjournal.in
+wrongside | Biker killed as SUV in wrong lane hits him in Gurugram | tribuneindia.com
+wrongside | Mumbai Tragedy: Young Motorcyclist Killed After JCB Driving On Wrong Side Rams Bike On Ghatkopar-Mankhurd Link Road; Driver Absconding | freepressjournal.in
+wrongside | Man killed as car speeding on wrong side hits motorbike in Pune; driver held | deccanherald.com
+wrongside | Surat biker dies after trying to save another wrong-side rider; accident CCTV goes viral | deshgujarat.com
+ball | Boy dies after being hit by speeding motorcycle in Bengaluru | theprint.in
+- | Two college students on motorcycle killed, one teenage girl injured in accident | theprint.in
+ball | Bengaluru: Four-year-old dies in Rachenahalli hit-and-run; biker arrested | deccanherald.com
+elder | Mumbai Accident: Youth Seriously Injured After Being Hit By Speeding Motorcycle In Vikhroli, CCTV Footage Surfaces | freepressjournal.in
+onfoot | Indore: 18-Year-Old Girl Dies After Being Hit By Speeding Bike While Crossing Road | freepressjournal.in
+onfoot | Navi Mumbai: Woman Crossing Road With Child Dies After Being Hit By Speeding Motorcycle In Uran Charphata Area | freepressjournal.in
+ball | Speeding biker kills 5-year-old boy | tribuneindia.com
+onfoot | 15-year-old boy killed after speeding scooter hits him in northwest Delhi, accused arrested | theprint.in
+ball | Caught On Cam: Class 2 Girl Knocked Down By Motorcycle While Crossing Road In Maharashtra's Beed; Biker Flees From Spot | freepressjournal.in
+ball | Out For Kanja Bhoj, 12-Year-Old Girl Hit By Speeding Bike In MP's Chhatarpur; Leg Fractured, Head Injured | freepressjournal.in
+darktruck | Two killed as motorcycle rams into parked truck in Sonbhadra | theprint.in
+darktruck | Bengaluru road accident: Man killed as motorcycle rams into parked lorry | deccanherald.com
+- | One killed after scooter rams into truck on Jalandhar-Ludhiana highway | tribuneindia.com
+darktruck | Youth killed after bike hits stationary truck | tribuneindia.com
+darktruck | Mumbai News: 20-Year-Old Biker Killed After Crashing Into Parked Dumper On Western Express Highway | freepressjournal.in
+darktruck | Navi Mumbai Tragedy: 23-Year-Old Biker Dies After Crashing Into Stationary Container Truck In Panvel; Driver Booked For Negligence | freepressjournal.in
+- | One killed as bike rams into truck on Hyderabad outskirts | telanganatoday.com
+darktruck | Youth killed as bike rams into parked truck in Kapurthala | tribuneindia.com
+darktruck | Bike rams into parked truck in Karnal, three dead | tribuneindia.com
+door | Video: Telangana Woman Dies After Scooty Crashes Into Suddenly Opened Car Door In Mahabubnagar | freepressjournal.in
+door | Biker killed after crashing into opened car door in Telangana's Paloncha | telanganatoday.com
+door | Roorkee Accident Video: Biker Killed After Car Door Opens Suddenly, Truck Runs Over Him | freepressjournal.in
+door | Arani: Car door opens suddenly, causing biker to fall, bus then runs over him | dtnext.in
+- | Bengal native ran over by car in Anna Nagar | dtnext.in
+door | Hyderabad: Bike rider dies after crashing into open car door | telanganatoday.com
+door | Speeding Motorcycle Crashes Into Suddenly Opened Car Door In Firozabad, One Dead - CCTV Footage Of Incident Goes Viral | freepressjournal.in
+- | Hyderabad: Motorist killed in road accident at Narsingi | telanganatoday.com
+door | Hit by Shobha Karandlaje's car door, man falls off scooter, run over by bus in Bengaluru | deccanherald.com
+- | Truck driver booked after fatal collision near Bagwain | tribuneindia.com
+- | Mumbai Road Accidents: Three Killed In Separate Crashes, Motorcyclist Crushed By BEST Bus On SCLR | freepressjournal.in
+overtake | Motorcyclist crushed to death under truck's front wheel while overtaking in Latur city | theprint.in
+- | Bhiwandi Accident: 25-Year-Old Motorcyclist Killed After Truck Collision Near ST Bus Stand; Auto Parking Under Scrutiny | freepressjournal.in
+overtake | Speeding Biker Collides With Bus While Overtaking Vehicle In Mumbai's Aarey Colony; Dies | freepressjournal.in
+- | Mumbai Accident: 19-Year-Old Woman Dies After Motorcycle Collides With BEST Bus In Byculla | freepressjournal.in
+overtake | Video: Man Dies After Being Crushed Under Govt Bus While Attempting To Overtake In Hyderabad | freepressjournal.in
+overtake | Palghar: 2 Men Killed As Motorcycle Loses Balance While Overtaking ST Bus In Boisar | freepressjournal.in
+- | 22-year-old motorcyclist killed after being run over by bus in west Delhi | tribuneindia.com
+overtake | On Camera: Biker Crushed To Death While Attempting To Overtake Bus From Left In Surat | freepressjournal.in
+- | Biker rams into bus, dies | tribuneindia.com
+- | Man crushed to death as private bus rams bike in Hyderabad's Moosapet | telanganatoday.com
+- | Man crushed to death by bus | tribuneindia.com
+- | Man hit by roadways bus dies | tribuneindia.com
+- | Cricketer dies as bike, bus collide | tribuneindia.com
+- | Hit by bus, doctor from Bihar dies in Dhakoli; colleague hurt | tribuneindia.com
+- | Man dies in road accident in Delhi's Vivek Vihar | theprint.in
+- | Couple crushed to death in Adilabad | telanganatoday.com
+elder | 79-year-old retired teacher dies after motorcycle hits him in Shamshabad | telanganatoday.com
+elder | Mumbai Accident: 19-Year-Old Student Dies After Being Hit By Bike, Run Over By Bus At Wadala Bridge | freepressjournal.in
+- | Bengaluru Accident: Biker Killed in Collision with BMTC Bus on Hesaraghatta Road | deccanherald.com
+- | Two youths killed in bike-bus collision near Dehra Gopipur | tribuneindia.com
+headon | Maharashtra: Two 25-Year-Old Men Killed In Head-On Collision Between Motorcycle & MSRTC Bus In Beed | freepressjournal.in
+- | Malad BEST Bus Accident: 35-Year-Old Pillion Rider Dies After Fatal Motorcycle-Rickshaw Collision On Marve Road, FIR Filed | freepressjournal.in
+cow | सांड़ से टकराकर बाइक सवार की मौत | amarujala.com
+cow | सांड से टकराई बाइक, युवक की मौत | amarujala.com
+darktruck | एनएच-34 पर खड़े ट्रक से टकराई बाइक, पिता-पुत्र की मौत | amarujala.com
+cow | सांड़ से बाइक टकराई, युवक की मौत | amarujala.com
+- | ट्रक से जा टकराया बाइक सवार, मौत | amarujala.com
+cow | सांड़ से टकराई बाइक, युवक की मौत, दोस्त भी हुआ घायल | amarujala.com
+cow | सांड़ से टकराई बाइक, किसान की कानपुर ले जाते समय मौत | amarujala.com
+cow | सड़क पर बेसहारा सांड से टकराई बाइक, फर्नीचर मिस्त्री की मौत | amarujala.com
+- | हादसे में घायल बुजुर्ग व्यक्ति की उपचार के दौरान मौत | amarujala.com
+- | भाखड़ा नहर के पास भिड़े दो वाहन, बुजुर्ग की मौत | amarujala.com
+elder | सेक्टर-62 में बाइक की टक्कर से घायल बुजुर्ग की मौत, प्राथमिकी दर्ज | amarujala.com
+- | सलेमपुर में वाहन की टक्कर से बाइक सवार बुजुर्ग की मौत | amarujala.com
+- | दो बाइकों की टक्कर में बुजुर्ग की मौत | amarujala.com
+elder | बाइक की टक्कर से सड़क पार कर रहे बुजुर्ग की मौत, पत्नी बची | amarujala.com
+elder | तेज रफ्तार बाइक की टक्कर से खेत जा रहे बुजुर्ग की मौत | amarujala.com
+elder | बाइक की टक्कर से बुजुर्ग की मौत | amarujala.com
+elder | तेज रफ्तार बाइक की टक्कर से बुजुर्ग की मौत, नाती समेत तीन घायल | amarujala.com
+elder | बाइक की टक्कर से 75 वर्षीय बुजुर्ग की मौत | amarujala.com
+overtake | श्रावस्ती में ओवरटेक के दौरान भिड़ी दो बाइकें; एक की मौत, तीन घायल | amarujala.com
+- | वाहन की टक्कर से बाइक सवार साले की मौत | amarujala.com
+- | यहां तेज रफ्तार बालू लदे ट्रक का कहर, बाइक सवार महिला और पुरुष को कुचला; दोनों की मौत | amarujala.com
+- | अज्ञात वाहन की टक्कर से बाइक सवार की मौत, शिनाख्त नहीं | amarujala.com
+overtake | ओवरटेक में ट्रक की चपेट में आया बाइक सवार युवक, मौत | amarujala.com
+overtake | ओवरटेक के दौरान ट्रेलर की चपेट में आई बाइक, युवक की मौत | amarujala.com
+overtake | ओवरटेक करते समय वाहन की चपेट में आने से युवक की मौत | amarujala.com
+overtake | ओवरटेक के प्रयास में बाइक को कार ने मारी टक्कर, एक की मौत, दो गंभीर घायल | patrika.com
+overtake | ओवरटेक करने में लोडर ने बाइक में मारी टक्कर, युवक की मौत, साथी घायल | amarujala.com
+- | तेज रफ्तार ट्रेलर ने बाइक सवार को रौंदा, मौके पर मौत; फरार चालक की तलाश | amarujala.com
+- | बंगलूरू में जानलेवा बाइक स्टंट: युवकों के सिर पर सवार थी रफ्तार की सनक, जान गंवाई | amarujala.com
+headon | दो बाइकों की आमने-सामने भिड़ंत में केयरटेकर की मौत, दो गंभीर | amarujala.com
+- | दो बाइकों की टक्कर के बाद हुई मारपीट, युवक घायल | amarujala.com
+headon | जालौन में भीषण सड़क हादसा: दो बाइकों की आमने-सामने टक्कर, मासूम समेत 2 की मौत | patrika.com
+headon | पटना में भीषण सड़क हादसा, दो बाइकों की आमने-सामने की टक्कर में दो युवकों की मौत, एक घायल | amarujala.com
+headon | दो बाइक की आमने-सामने टक्कर, तीन लोग घायल | amarujala.com
+- | दो बाइकों की भिड़ंत, पिता-पुत्र समेत तीन लोगों की मौत | amarujala.com
+headon | दो बाइक की आमने-सामने टक्कर एक की मौत, दो की हालत गंभीर | amarujala.com
+- | अलग-अलग सड़क दुर्घटनाओं में तीन घायल | amarujala.com
+headon | बाइकों की आमने-सामने भिड़ंत में तीन घायल | amarujala.com

@@ -1,0 +1,30 @@
+What the crash-report reader printed the first time it saw each unseen set (25 December 2026).
+The reader was improved after each run, so running the script today gives better numbers. These are the ones we report.
+
+=== headlines-2.txt, first run ===
+wrong     wanted wrongside, got elder: Biker killed as SUV in wrong lane hits him in Gurugram
+missed    wanted ball, got -: Boy dies after being hit by speeding motorcycle in Bengaluru
+missed    wanted ball, got -: Bengaluru: Four-year-old dies in Rachenahalli hit-and-run; biker arrested
+missed    wanted elder, got -: Mumbai Accident: Youth Seriously Injured After Being Hit By Speeding Motorcycle In Vikhroli, CCTV Footage Surfaces
+missed    wanted ball, got -: Speeding biker kills 5-year-old boy
+missed    wanted ball, got -: Out For Kanja Bhoj, 12-Year-Old Girl Hit By Speeding Bike In MP's Chhatarpur; Leg Fractured, Head Injured
+missed    wanted darktruck, got -: Mumbai News: 20-Year-Old Biker Killed After Crashing Into Parked Dumper On Western Express Highway
+invented  wanted -, got elder: Mumbai Accident: 19-Year-Old Woman Dies After Motorcycle Collides With BEST Bus In Byculla
+missed    wanted elder, got -: Mumbai Accident: 19-Year-Old Student Dies After Being Hit By Bike, Run Over By Bus At Wadala Bridge
+invented  wanted -, got elder: हादसे में घायल बुजुर्ग व्यक्ति की उपचार के दौरान मौत
+invented  wanted -, got elder: भाखड़ा नहर के पास भिड़े दो वाहन, बुजुर्ग की मौत
+invented  wanted -, got elder: सलेमपुर में वाहन की टक्कर से बाइक सवार बुजुर्ग की मौत
+invented  wanted -, got elder: दो बाइकों की टक्कर में बुजुर्ग की मौत
+
+110 headlines
+Says what happened (71): right road 63, "can't tell" 7, wrong road 1
+Too vague or another kind (39): correctly "can't tell" 34, built a road anyway 5
+
+=== headlines-3.txt, first run ===
+wrong     wanted door, got wrongside: Hyderabad: Toddler dies in crash with car door open on wrong side
+missed    wanted elder, got -: Hyderabad: Two morning walkers killed in sports bike crash
+invented  wanted -, got leadbrake: Andhra Pradesh: Two dead as a lorry crashes two wheeler from rear end in Konaseema
+
+39 headlines
+Says what happened (10): right road 8, "can't tell" 1, wrong road 1
+Too vague or another kind (29): correctly "can't tell" 28, built a road anyway 1

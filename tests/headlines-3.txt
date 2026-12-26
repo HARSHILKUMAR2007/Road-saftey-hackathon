@@ -1,0 +1,41 @@
+# Third set: real headlines collected by web search on 25 December 2026, from other news sites, after the reader's last change. Labelled (by Claude Code) BEFORE it was run on them.
+# None is in the first two sets. Labels as in headlines-2.txt. One search result was left out because it reported a suicide, not a crash.
+- | Tragic! Boy dies under truck wheels, father and sister fight for life in Sonepur | kalingatv.com
+swerve | Maharashtra Accident News: Seven-Year-Old Boy Killed After Bike Hits Pothole, Run Over by Truck on Parol–Shirsad Road | lokmattimes.com
+- | Fatal Accident in Bijni's Bishnupur: Young Rider Dies | sentinelassam.com
+- | Telangana: 12-yr-old among three killed in Khammam bike crash | siasat.com
+swerve | 22-year-old falls into open pothole in Sircilla; dies after four days | siasat.com
+darktruck | Guwahati: Motorcyclist Dies After Crashing Into Parked Truck at Bherakuchi | sentinelassam.com
+swerve | Bhiwandi Accident: 'Who Will I Tie Rakhi To Now?' Sister Asks After Teen Dies Hitting Pothole in Wada Road Ahead of Raksha Bandhan | lokmattimes.com
+swerve | Thane: Pothole-Ridden Bhiwandi-Wada Road Claims Life of 18-Year-Old | lokmattimes.com
+- | Viral video shows biker crushed under truck in Mangaluru | orissapost.com
+- | Mahbubnagar Accident: 5 Killed After Speeding Hayabusa Bike Crashes Into Car in Telangana | lokmattimes.com
+- | Gurugram: Biker killed after being hit by SUV | thehansindia.com
+- | 5 killed as speeding sports bike rams into car in Mahabubnagar, Telangana | assamtribune.com
+door | Hyderabad: Toddler dies in crash with car door open on wrong side | siasat.com
+- | Bikers races to death, KSRTC bus catches fire in collision | thehansindia.com
+headon | Kumar Bhaskar Varma Setu Accident: Bullet Rider Killed in Head-On Collision With Truck | sentinelassam.com
+- | Hyderabad: Software engineer dies in bike collision in Jeedimetla | siasat.com
+- | Kolhapur Road Accident Caught On CCTV: Man Killed, Wife Injured As Speeding Car Rams Into Bike In Maharashtra (VIDEO) | lokmattimes.com
+door | Pune Accident: 78-Year-Old Retired Teacher Dies After Motorcycle Hits Suddenly Opened Car Door | lokmattimes.com
+- | Man killed as two bikes collide in Chevella | siasat.com
+- | Four, including 3-year-old, killed in road mishap in Kandhamal; woman critical | sambadenglish.com
+- | Couple killed, 3 minor daughters critical as speeding car hits bike in MP's Pandhurna | thehansindia.com
+- | Road accident claims another woman's life in Guwahati | sentinelassam.com
+- | Road accident in Hyderabad: GHMC blamed for schoolgirl's death | siasat.com
+- | Pathsala Road Accident: Woman Killed, Daughter Critically Injured on NH-27 | sentinelassam.com
+- | Two Rajahmundry girls died in road accident in Chennai | thehansindia.com
+- | Mumbai Tragedy: Woman, 21-Year-Old Biker Killed in Mahim Crash Before Guru Purnima Pilgrimage | lokmattimes.com
+- | Two Indians killed in road accident in Dubai | thehansindia.com
+elder | Hyderabad: Two morning walkers killed in sports bike crash | siasat.com
+- | Mumbai: Woman, 21-year-old biker killed in high-speed collision on Mahim Causeway | thehansindia.com
+- | Telangana: Two killed after a bike collides lorry in Jeedimetla | thehansindia.com
+- | Two killed in a road accident in Vizag | thehansindia.com
+- | Three bike riders killed after two-wheeler crashes into bus in Saundatti | thehansindia.com
+- | Nashik Road Accident: Woman Dies After ST Bus Hits Two-Wheeler; Husband Critically Injured | lokmattimes.com
+- | Pune Road Accident: Three Killed After State Transport Bus Hits Two-Wheeler on Alandi-Pandharpur Highway | lokmattimes.com
+uturn | Scooter rider killed as truck makes sudden U-turn near Guwahati ISBT, probe on | sentinelassam.com
+- | Guwahati: Goods Truck Collides with Scooter at ISBT, Rider Killed | sentinelassam.com
+- | Pune Road Accident: Two-Wheeler Rider Killed in Collision with Speeding Container in Hadapsar | lokmattimes.com
+- | Andhra Pradesh: Two dead as a lorry crashes two wheeler from rear end in Konaseema | thehansindia.com
+- | Woman killed after a bus collides two-wheeler in Hyderabad's Kukatpally | thehansindia.com

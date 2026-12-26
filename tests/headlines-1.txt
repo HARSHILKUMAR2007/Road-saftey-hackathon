@@ -1,0 +1,66 @@
+# Real Indian news headlines, collected by web search on 25 December 2026 and labelled (by Claude Code) BEFORE the reader was run on them.
+# label | headline | source.  "-" means the headline does not say enough, or the crash is not one of the 12 kinds, so the reader should say it can't tell.
+# "headon" accepts overtake or wrongside, because a headline rarely says which.
+cow | MP: Speeding Biker Hits A Herd Of Stray Cows In Sagar, Both Dead | freepressjournal.in
+cow | Rider dies after collision with stray cattle in Canacona | thegoan.net
+cow | Biker dies after colliding with stray cattle in Valsad | deshgujarat.com
+cow | Stray Cattle Menace: Vadodara Biker Killed After Crashing Into Cow on Road | deshgujarat.com
+cow | Vadodara youth dies after bike slips while trying to avoid stray cow | deshgujarat.com
+cow | 2-wheeler rider killed in mishap with stray cattle, car at Arpora | thegoan.net
+cow | Truck runs over man who fell off bike after collision with cow on Kundrathur-Sriperumbudur road | dtnext.in
+cow | 2 youth riding bike hit cow, fall on road, run over by car | newindianexpress.com
+cow | Biker Killed After Crashing into Stray Cattle on Sanand-Bavla Highway | deshgujarat.com
+cow | Biker drives into stray cattle, both die | newindianexpress.com
+cow | Rider critical as motorcycle rams into stray cattle at Canacona | thegoan.net
+cow | Biker dies, friend hurt as bike collides with stray animal | tribuneindia.com
+cow | Chennai: Biker swerves to avoid hitting stray cow, collides with car instead, dies | dtnext.in
+cow | Bike rider dies after hitting a cow in Puzhal | dtnext.in
+cow | Motorcyclist dies after collision with stray cow | business-standard.com
+- | Bengaluru accident: Woman dies after two-wheeler skids on Ananthanagar main road | telanganatoday.com
+elder | 3 people killed after speeding motorcycle hit pedestrian at Marine Drive in Mumbai | newsonair.gov.in
+elder | Pedestrian killed in Saroornagar road mishap, rider detained | telanganatoday.com
+elder | Pedestrian, Speeding Biker Lost Their Lives In A Tragic Road Accident In Indore | freepressjournal.in
+elder | Mumbai Accident: 3 Killed In Early Morning Crash At Marine Drive After Bike Hits Elderly Pedestrian | freepressjournal.in
+elder | Bengaluru: 27-year-old bank employee killed by speeding motorcycle while crossing road for lunch | thelogicalindian.com
+elder | Speeding biker kills pedestrian on CG Road in Ahmedabad | gujaratsamachar.com
+elder | HDFC Bank employee killed in bike crash while crossing road | newskarnataka.com
+elder | Mumbai Tragedy: 35-Year-Old Pedestrian Killed After Being Hit By Speeding Motorcycle In Malad East; Rider Booked | freepressjournal.in
+elder | Labourer killed after speeding Bullet motorcycle hits him in Shamshabad | telanganatoday.com
+elder | Pedestrian hit by motorcycle in Verna dies | thegoan.net
+elder | Mahim Crash: Speeding KTM Rider, Woman Pedestrian Killed In Fatal Road Accident | freepressjournal.in
+elder | Pedestrian killed after being hit by two-wheeler in Siddipet | telanganatoday.com
+door | Tragic Collision: Open Car Door Leads to Fatal Scooter Accident | devdiscourse.com
+- | Rajasthan: Two killed, one injured after bike collides with bus in Pali | theprint.in
+- | Man killed as his motorcycle comes under wheel of BEST bus | theprint.in
+- | Motorcyclist killed in collision with private bus near Kundapur | newskarnataka.com
+- | Scooter Rider Crushed To Death By BEST Bus In Mumbai | outlookindia.com
+headon | Karnataka Accident Video: Dashcam Shows Biker's Head-On Collision With Truck While Attempting Risky Overtake On Curve | freepressjournal.in
+headon | Pune: Two Killed, One Critically Injured In Head-On Collision Between PMPML Bus & Motorcycle In Katraj Ghat | freepressjournal.in
+- | Father-son duo killed in bus-bike collision in Kapurthala | tribuneindia.com
+- | Youth dies in road mishap in Hoshiarpur | tribuneindia.com
+- | Biker killed as private bus rams multiple vehicles in Himachal's Una | theprint.in
+darktruck | Two die as bike hits parked truck on Madhusudan bridge in Cuttack | ommcomnews.com
+- | 2 youths killed, 1 critical in tractor-bike collision in Odisha's Bhadrak | odishabytes.com
+headon | One killed, another injured as two bikes collide head-on | odishabytes.com
+- | Youth Killed, Another Injured As Bike Hits Roadside Tree | odishabytes.com
+- | Three killed in truck-bike collision in Cuttack | odishabytes.com
+- | Two killed, four injured due to bike-scooter collision in Dhenkanal | ommcomnews.com
+- | Two youths killed, one injured as iron ore truck hits bike in Keonjhar | ommcomnews.com
+- | Youth dies after train hits motorcycle in Odisha's Khurda | odishabytes.com
+darktruck | Bengaluru: Biker dies after crashing into unmarked tipper lorry on ORR | deccanherald.com
+- | Biker killed after lorry knocks him down in Bengaluru's Nagarabhavi | deccanherald.com
+- | Biker dies in collision with moving lorry | deccanherald.com
+- | Biker killed after crashing into roadside pole near Anekal on Bengaluru outskirts | theprint.in
+- | Lorry rams bike, rider killed | deccanherald.com
+- | Two dancers die after bike collides with lorry on city outskirts | deccanherald.com
+- | Drunk lorry driver mows down two-wheeler rider | deccanherald.com
+- | 27-year-old biker killed in hit and run in Bengaluru | deccanherald.com
+- | Woman dies after tipper lorry rams scooter from behind | keralakaumudi.com
+- | Biker dies after ramming truck, lorry mows down onlooker | dtnext.in
+- | 2 Students Die As Lorry Rams Into Two-Wheeler | deccanchronicle.com
+- | Motorist crushed to death as scrap lorry overturns at Erode intersection | dtnext.in
+- | Kochi road tragedy: Postwoman killed, husband injured in tanker truck collision | thenewsminute.com
+- | Two youth killed as lorry rams motorcycle in Thiruvananthapuram | metrovaartha.com
+- | Mineral-laden lorry rams bike, killing college girl in Kumari | dtnext.in
+- | 2 killed, 1 hurt as bike hits lorry in Tiruchy | dtnext.in
+- | Biker dies after colliding with canter | deccanherald.com
