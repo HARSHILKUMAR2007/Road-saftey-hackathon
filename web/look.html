@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>Scene viewer</title><link rel="stylesheet" href="style.css"><style>body{margin:0}canvas{width:100vw;height:100vh;display:block}#m{position:fixed;left:8px;top:8px;background:#fff;font:14px sans-serif;padding:2px 6px}</style><canvas id="c"></canvas><div id="m"></div>
+<script type="module">
+// Developer page: draws one scene at one moment. look.html?type=ball&seed=11&t=6 (t may be clue, onset, crash)
+const m=document.getElementById('m');addEventListener('error',e=>m.textContent=e.message);addEventListener('unhandledrejection',e=>m.textContent=e.reason?.stack||e.reason)
+const {World}=await import('./world.js'),{make}=await import('./scenes.js'),{facts}=await import('./physics.js');await document.fonts.load('800 40px Overpass')
+const q=new URLSearchParams(location.search),o={seed:+(q.get('seed')??1)};for(const k of['time','weather','env'])if(q.get(k))o[k]=q.get(k);if(q.get('kmh'))o.kmh=+q.get('kmh')
+if(q.get('walk')){ // look.html?walk=fast&seed=4&step=6&t=8&view=kerb|seat&look=1.2 draws a crossing on foot
+const {Kerb,fresh}=await import('./walk.js'),{cross}=await import('./crossings.js'),w=new World(document.getElementById('c')),k=new Kerb(w,{stop(){}}),sc=fresh(q.get('walk'),o),r=q.get('step')?cross(sc,+q.get('step')):null
+k.load(sc);if(r)k.me.path=[[0,-4.9,sc.S],[r.t0,-4.9,sc.S],[r.t0+9.8/1.2,4.9,sc.S]];if(q.get('zoom')){w.cam.zoom=+q.get('zoom');w.cam.updateProjectionMatrix()}k.look=+(q.get('look')??0);const t=q.get('t')==='end'?r.end-.05:+(q.get('t')??3)
+q.get('view')==='seat'?k.seat(t,r,sc.actors.find(a=>a.id===r.id)):k.eyes(t,r);if(q.has('clean'))m.remove();else m.textContent=`${sc.type} #${sc.seed} ${sc.env} t=${t.toFixed(2)} ${r?r.kind:''}`;window.drawn=true
+}else{
+const sc=make(q.get('type')??'ball',o),f=facts(sc),at={clue:sc.clue?.show,onset:(f.onset??0)+.5,crash:(f.crash??0)-.25,last:f.last},t=at[q.get('t')]??+(q.get('t')??3),a=performance.now(),w=new World(document.getElementById('c'));w.load(sc);if(q.has('nobars'))w.bars.visible=false;if(q.get('zoom')){w.cam.zoom=+q.get('zoom');w.cam.updateProjectionMatrix()}const b=performance.now();w.draw(t,+(q.get('tr')??Infinity)||Infinity)
+if(!q.has('clean'))m.textContent=`${sc.type} #${sc.seed} ${sc.env} t=${t.toFixed(2)} load ${Math.round(b-a)} ms, ${w.gl.info.render.triangles} triangles, ${w.gl.info.render.calls} calls`;else m.remove();window.drawn=true}
+</script>
