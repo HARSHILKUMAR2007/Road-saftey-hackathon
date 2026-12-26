@@ -124,7 +124,7 @@ tests/               all the tests in this file
 
 ## 4. Setup and run
 
-You need a laptop with **Python 3.8 or newer** and a current browser. We used Microsoft Edge and Google Chrome, on a laptop and on a phone. There is nothing else to install.
+You need a laptop or pc  with **Python 3.8 or newer** and a current browser. We used Microsoft Edge and Google Chrome, on a laptop and on a phone. There is nothing else to install.
 
 | On | Do this |
 |---|---|
