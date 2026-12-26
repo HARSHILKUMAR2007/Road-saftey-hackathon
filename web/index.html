@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ek Second: see danger one second earlier</title>
+<meta name="description" content="A riding test and trainer that helps two-wheeler riders spot danger earlier on Indian roads.">
+<meta name="theme-color" content="#ffcb05">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="stage">
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#8f1a14"/><rect width="3" height="7" fill="#d9483f"/></pattern></defs></svg>
+<canvas id="road"></canvas>
+<div id="fade"></div>
+<div id="ring" hidden><span></span></div>
+<div id="hud" hidden>
+  <div id="count" class="plate"></div>
+  <p id="hint" role="status"></p>
+  <button id="mute" class="plate" aria-pressed="false"></button>
+  <button id="quit" class="plate"></button>
+  <button id="brake" class="brake" tabindex="-1" hidden></button>
+</div>
+<header id="bar">
+  <a class="logo" href="#home"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="30" rx="5" transform="rotate(45 24 24)" fill="#ffcb05"/><rect x="11.5" y="11.5" width="25" height="25" rx="3" transform="rotate(45 24 24)" fill="none" stroke="#17171a" stroke-width="2"/><path d="M24 13.5V24l6.5 4.5" fill="none" stroke="#17171a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Ek Second</b></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav"></button>
+  <nav id="nav"></nav>
+  <button id="lang"></button>
+</header>
+<main id="app"></main>
+<noscript>Ek Second needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
